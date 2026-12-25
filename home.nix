@@ -74,6 +74,7 @@
         enabled-extensions = [
           "kimpanel@kde.org"
           "workspaces-by-open-apps@favo02.github.com"
+          "paperwm@paperwm.github.com"
         ];
         disabled-extensions = [];
       };
@@ -95,42 +96,41 @@
         activate-window-menu = [];
       };
 
-      #      "org/gnome/shell/extensions/paperwm/keybindings" = {
-      #        close-window = ["<Super>x"];
-      #        switch-left = ["<Super>h"];
-      #        switch-right = ["<Super>l"];
-      #        switch-up = ["<Super>k"];
-      #        switch-down = ["<Super>j"];
-      #        move-left = ["<Control><Super>h"];
-      #        move-right = ["<Control><Super>l"];
-      #        move-up = ["<Control><Super>k"];
-      #        move-down = ["<Control><Super>j"];
-      #        live-alt-tab = [];
-      #        slurp-in = ["<Super>semicolon"];
-      #        barf-out = ["<Shift><Super>quotedbl"];
-      #        barf-out-active = ["<Super>quotedbl"];
-      #        switch-up-workspace = ["<Super>i"];
-      #        switch-down-workspace = ["<Super>u"];
-      #        move-up-workspace = ["<Control><Super>i"];
-      #        move-down-workspace = ["<Control><Super>u"];
-      #        switch-monitor-right = ["<Super>o"];
-      #        switch-monitor-left = ["<Super>y"];
-      #        move-monitor-right = ["<Control><Super>o"];
-      #        move-monitor-left = ["<Control><Super>y"];
-      #      };
-      #
+      "org/gnome/shell/extensions/paperwm/keybindings" = {
+        close-window = ["<Super>x"];
+        switch-left = ["<Super>h"];
+        switch-right = ["<Super>l"];
+        switch-up = ["<Super>k"];
+        switch-down = ["<Super>j"];
+        move-left = ["<Control><Super>h"];
+        move-right = ["<Control><Super>l"];
+        move-up = ["<Control><Super>k"];
+        move-down = ["<Control><Super>j"];
+        live-alt-tab = [];
+        slurp-in = ["<Super>semicolon"];
+        barf-out = ["<Shift><Super>quotedbl"];
+        barf-out-active = ["<Super>quotedbl"];
+        switch-up-workspace = ["<Super>i"];
+        switch-down-workspace = ["<Super>u"];
+        move-up-workspace = ["<Control><Super>i"];
+        move-down-workspace = ["<Control><Super>u"];
+        switch-monitor-right = ["<Super>o"];
+        switch-monitor-left = ["<Super>y"];
+        move-monitor-right = ["<Control><Super>o"];
+        move-monitor-left = ["<Control><Super>y"];
+      };
 
-      # "org/gnome/shell/extensions/paperwm" = {
-      #   animation-time = 0.0;
-      #   disable-topbar-styling = true;
-      #   show-focus-mode-icon = false;
-      #   show-open-position-icon = false;
-      #   minimap-scale = 0.0;
-      #   minimap-shade-opacity = 0;
-      #   vertical-margin = 10;
-      #   vertical-margin-bottom = 10;
-      #   horizontal-margin = 10;
-      # };
+      "org/gnome/shell/extensions/paperwm" = {
+        animation-time = 0.0;
+        disable-topbar-styling = true;
+        show-focus-mode-icon = false;
+        show-open-position-icon = false;
+        minimap-scale = 0.0;
+        minimap-shade-opacity = 0;
+        vertical-margin = 10;
+        vertical-margin-bottom = 10;
+        horizontal-margin = 10;
+      };
 
       # "org/gnome/mutter" = {
       #   experimental-features = ["scale-monitor-framebuffer" "xwayland-native-scaling"];

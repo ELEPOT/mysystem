@@ -310,6 +310,7 @@
     # gnome extensions
     gnomeExtensions.kimpanel
     gnomeExtensions.workspaces-indicator-by-open-apps
+    gnomeExtensions.paperwm
     #faudio
     #alsa-lib
     #mission-center
