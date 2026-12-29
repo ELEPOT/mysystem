@@ -301,6 +301,16 @@
     };
   };
 
+  programs.jujutsu = {
+    enable = true;
+    settings = {
+      user = {
+        name = "ELEPOT";
+        email = "elepotmail0@gmail.com";
+      };
+    };
+  };
+
   programs.mpv = {
     enable = true;
 
