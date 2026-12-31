@@ -308,6 +308,9 @@
         name = "ELEPOT";
         email = "elepotmail0@gmail.com";
       };
+      snapshot = {
+        max-new-file-size = "100MiB";
+      };
     };
   };
 
